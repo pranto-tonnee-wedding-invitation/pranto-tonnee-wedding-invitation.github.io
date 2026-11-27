@@ -14,7 +14,7 @@ It's a plain static site with no build step and no frameworks: `index.html`, `as
 | WhatsApp number that receives RSVPs | `PHONE` at the top of `assets/js/main.js` |
 | Event date/time for the countdown | `EVENT` at the top of `assets/js/main.js` |
 | Couple illustration | `assets/images/couple.webp` (2400 px wide) and `couple-1400.webp` (phones) |
-| Link preview image (WhatsApp/Facebook) | `assets/images/og-image.jpg` (1200×630) |
+| Link preview image (WhatsApp/Facebook) | `assets/images/og-couple.jpg` (1200×630, couple centred so WhatsApp’s square crop shows them) |
 | Background music (optional) | Add `assets/audio/song.mp3`. A music button appears automatically |
 
 ## Opening gate
