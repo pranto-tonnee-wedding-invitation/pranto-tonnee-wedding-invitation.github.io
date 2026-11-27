@@ -21,16 +21,20 @@
     if (opened) return;
     opened = true;
     playSong();
-    cover.classList.add('open');
-    root.classList.remove('is-locked');
-    root.classList.add('is-ready');
-    petals(26);
+    cover.classList.add('opening');                 // seal lifts, doors swing open
+    const zoomAt = RM ? 0 : 1700;
+    setTimeout(() => {
+      cover.classList.add('zoom');                  // fly through the doorway
+      root.classList.remove('is-locked');
+      root.classList.add('is-ready');
+      petals(26);
+    }, zoomAt);
     setTimeout(() => {
       cover.classList.add('gone');
       const id = decodeURIComponent(location.hash.slice(1));
       const t = id && document.getElementById(id);
       if (t) t.scrollIntoView();
-    }, RM ? 50 : 1500);
+    }, zoomAt + (RM ? 300 : 1500));
   }
   cover.addEventListener('click', openCover);
   cover.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openCover(); } });

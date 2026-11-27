@@ -1,0 +1,6 @@
+# local-only files
+_backup/
+pranto_couple.png
+_source/gate/*.png
+_source/gate/.chrome-prof/
+*.log
