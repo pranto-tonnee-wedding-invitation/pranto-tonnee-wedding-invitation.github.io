@@ -123,7 +123,7 @@
     setTimeout(() => URL.revokeObjectURL(a.href), 4000);
   });
 
-  /* ---------- toast / copy / share ---------- */
+  /* ---------- toast / copy ---------- */
   let toastT = 0;
   function toast(msg) {
     const t = $('#toast');
@@ -132,12 +132,6 @@
   }
   const copy = async (text) => { try { await navigator.clipboard.writeText(text); return true; } catch { return false; } };
   $('#copyAddr').addEventListener('click', async () => toast((await copy(ADDRESS)) ? 'ঠিকানা কপি হয়েছে ✓' : ADDRESS));
-  $('#share').addEventListener('click', async () => {
-    const url = location.href.split('#')[0];
-    const data = { title: TITLE, text: 'প্রান্ত ও তন্নীর বিবাহোত্তর সংবর্ধনা · শনিবার, ৯ জানুয়ারি ২০২৭ · সন্ধ্যা ৬টা · দ্য ক্যাফে রিও, গুলশান-১', url };
-    if (navigator.share) { try { await navigator.share(data); } catch { /* cancelled */ } return; }
-    toast((await copy(url)) ? 'লিংক কপি হয়েছে ✓' : url);
-  });
 
   /* ---------- RSVP → WhatsApp ---------- */
   (function rsvp() {
