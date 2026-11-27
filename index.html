@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=Galada&family=Hind+Siliguri:wght@300;400;500;600&family=Tiro+Bangla&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/images/palace.webp">
+<link rel="preload" as="image" href="assets/images/gate-palace.webp">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -63,15 +63,15 @@
 <!-- ============ Opening gate ============ -->
 <div class="gate" id="cover" role="button" tabindex="0" aria-label="দরজা খুলে দাওয়াতপত্র দেখুন">
   <div class="portal">
-    <img class="palace" src="assets/images/palace.webp" alt="" draggable="false">
     <div class="light"></div>
-    <div class="doors">
+    <div class="doors" aria-hidden="true">
       <i class="door l"></i><i class="door r"></i>
       <span class="seal">P<b>&amp;</b>T</span>
     </div>
+    <img class="frame" src="assets/images/gate-palace.webp" alt="" draggable="false">
   </div>
   <div class="g-top">
-    <p class="ar g-bism">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+    <img class="g-bism" src="assets/images/bismillah.webp" alt="বিসমিল্লাহির রাহমানির রাহীম">
     <p class="g-names">প্রান্ত <span>ও</span> তন্নী</p>
     <p class="g-date">০৯ · ০১ · ২০২৭</p>
   </div>

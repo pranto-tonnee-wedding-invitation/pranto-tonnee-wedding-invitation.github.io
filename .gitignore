@@ -1,6 +1,6 @@
 # local-only files
 _backup/
 pranto_couple.png
-_source/gate/*.png
-_source/gate/.chrome-prof/
+_source/
+assets/images/ref-gate/
 *.log

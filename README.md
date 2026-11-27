@@ -17,15 +17,6 @@ It's a plain static site with no build step and no frameworks: `index.html`, `as
 | Link preview image (WhatsApp/Facebook) | `assets/images/og-image.jpg` (1200×630) |
 | Background music (optional) | Add `assets/audio/song.mp3`. A music button appears automatically |
 
-## Opening gate artwork
+## Opening gate
 
-The watercolor palace and doors are generated from code in `_source/gate/`:
-
-```bash
-cd _source/gate
-python3 gen_gate.py        # writes palace.svg, door-l.svg, door-r.svg
-node render_gate.mjs       # renders them with headless Chrome (google-chrome-stable)
-python3 to_webp.py         # writes assets/images/palace.webp, door-l.webp, door-r.webp
-```
-
-If you move the doorway in `gen_gate.py`, update the matching percentages in `.light, .doors` and `.portal` (`transform-origin`) in `style.css`.
+The palace, doors, paper texture and Bismillah calligraphy (`assets/images/gate-*.webp`, `bismillah.webp`) come from a friend's earlier invitation site (kaziandzara.com). The doorway sits at `left:45% top:58.173% width:10% height:30.769%` of the palace image (see `.light, .doors` in `style.css`).
